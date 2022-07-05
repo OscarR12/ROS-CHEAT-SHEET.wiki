@@ -1,3 +1,5 @@
+# Configuración del entorno ROS en la maquina virtual.
+
 ## $ printenv | grep ROS
 
 Esté comando nos ayuda a verificar que las variables del entorno tales como [ROS_ROOT] y [ROS_PACKAGE_PATH] estén configurados.
