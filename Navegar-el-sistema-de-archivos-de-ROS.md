@@ -16,6 +16,7 @@ Primeramente se instala un paquete en ros-tutorials, con el código mostrado arr
 [rospack] permite obtener información sobre paquetes. En este tutorial se cubre la opción buscar, que devuelve la ruta al paquete.
 
 Por ejemplo: $ rospack find roscpp
+
 Que devuelve: YOUR_INSTALL_PATH/share/roscpp
 
 En mi caso: /opt/ros/noetic/share/roscpp
@@ -25,10 +26,13 @@ En mi caso: /opt/ros/noetic/share/roscpp
 [roscd] es parte de la suite [rosbash]. Este permite cambiar el directorio ([cd]) directamente a un paquete o una pila.
 
 Por ejemplo: $ roscd roscpp
+
 E imprimimos el directorio con: $ pwd
+
 Este devuelve: YOUR_INSTALL_PATH/share/roscpp
 
 En mi caso: /opt/ros/noetic/share/roscpp
+
 Es lo mismo que el anterior, sin embargo en este caso, ya me encontraba dentro de la carpeta o directorio.
 
 > Tenga en cuenta que, al igual que otras herramientas ROS, solo encontrará paquetes ROS que estén dentro de los directorios enumerados en su [ROS_PACKAGE_PATH]. Para ver qué hay en su [ROS_PACKAGE_PATH], escriba: $ echo $ROS_PACKAGE_PATH
