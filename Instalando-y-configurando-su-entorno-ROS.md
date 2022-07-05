@@ -1,9 +1,15 @@
-# Configuración del entorno ROS en la maquina virtual.
-
+# Manejando el entorno de ROS
 ## $ printenv | grep ROS
 
 Esté comando nos ayuda a verificar que las variables del entorno tales como [ROS_ROOT] y [ROS_PACKAGE_PATH] estén configurados.
 Al correr el comando se observa que si, además se destaca que en lugar de  kinetic, contamos con la noetic.
+
+## $ source /opt/ros/kinetic/setup.bash
+
+Este comando deberá ejecutarse  en cada nuevo shell que abra para tener acceso a los comandos ROS, a menos que agregue esta línea a su .bashrc. Este proceso le permite instalar varias distribuciones ROS (por ejemplo, indigo y kinetic) en la misma computadora y cambiar entre ellas.
+En mi caso el comando en lugar de kinetic o distro lleva noetic.
+
+# Creando el WS o espacio de trabajo en ROS.
 
 ## $ mkdir -p ~/catkin_ws/src
 ## $ cd ~/catkin_ws/
