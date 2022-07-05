@@ -1,8 +1,8 @@
 # Requisitos previos
 
-## $ sudo apt-get install ros-<distro>-ros-tutorials
+## $ sudo apt-get install ros-distro-ros-tutorials
 
-Primeramente se instala un paquete en ros-tutorials, con el código mostrado arriba, y en mi caso en lugar de <distro> se coloca noetic.
+Primeramente se instala un paquete en ros-tutorials, con el código mostrado arriba, y en mi caso en lugar de (distro) se coloca noetic.
 
 # _Importante: Descripción general rápida de los conceptos del sistema de archivos_
 
