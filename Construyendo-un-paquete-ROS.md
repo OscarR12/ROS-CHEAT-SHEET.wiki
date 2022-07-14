@@ -1,2 +1,0 @@
-# Construyendo paquetes
-
